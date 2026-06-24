@@ -1,0 +1,77 @@
+2026-06-24 16:49:04,870 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-24 16:49:04,870 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-24 16:49:04,872 - INFO -  * Restarting with stat
+2026-06-24 16:49:05,745 - WARNING -  * Debugger is active!
+2026-06-24 16:49:05,750 - INFO -  * Debugger PIN: 209-277-498
+2026-06-24 16:49:06,689 - INFO - 127.0.0.1 - - [24/Jun/2026 16:49:06] "GET / HTTP/1.1" 200 -
+2026-06-24 16:49:06,873 - INFO - 127.0.0.1 - - [24/Jun/2026 16:49:06] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-24 16:49:06,929 - INFO - 127.0.0.1 - - [24/Jun/2026 16:49:06] "GET /static/script.js HTTP/1.1" 200 -
+2026-06-24 16:49:07,129 - INFO - 127.0.0.1 - - [24/Jun/2026 16:49:07] "GET /static/script.js HTTP/1.1" 200 -
+2026-06-24 16:49:09,512 - INFO - 127.0.0.1 - - [24/Jun/2026 16:49:09] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-24 16:50:17,947 - INFO - 127.0.0.1 - - [24/Jun/2026 16:50:17] "GET / HTTP/1.1" 200 -
+2026-06-24 16:50:18,255 - INFO - 127.0.0.1 - - [24/Jun/2026 16:50:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-24 16:50:18,283 - INFO - 127.0.0.1 - - [24/Jun/2026 16:50:18] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:50:21,155 - INFO - 127.0.0.1 - - [24/Jun/2026 16:50:21] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:51:20,642 - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ContactFinder\\backend\\scraper.py', reloading
+2026-06-24 16:51:20,847 - INFO -  * Restarting with stat
+2026-06-24 16:51:21,823 - WARNING -  * Debugger is active!
+2026-06-24 16:51:21,827 - INFO -  * Debugger PIN: 209-277-498
+2026-06-24 16:51:36,967 - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ContactFinder\\app.py', reloading
+2026-06-24 16:51:37,084 - INFO -  * Restarting with stat
+2026-06-24 16:51:37,877 - WARNING -  * Debugger is active!
+2026-06-24 16:51:37,880 - INFO -  * Debugger PIN: 209-277-498
+2026-06-24 16:52:07,482 - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ContactFinder\\app.py', reloading
+2026-06-24 16:52:07,708 - INFO -  * Restarting with stat
+2026-06-24 16:56:23,351 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-24 16:56:23,352 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-24 16:56:23,354 - INFO -  * Restarting with stat
+2026-06-24 16:56:24,149 - WARNING -  * Debugger is active!
+2026-06-24 16:56:24,152 - INFO -  * Debugger PIN: 209-277-498
+2026-06-24 16:56:25,268 - INFO - 127.0.0.1 - - [24/Jun/2026 16:56:25] "GET / HTTP/1.1" 200 -
+2026-06-24 16:56:25,395 - INFO - 127.0.0.1 - - [24/Jun/2026 16:56:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-24 16:56:25,411 - INFO - 127.0.0.1 - - [24/Jun/2026 16:56:25] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:56:25,633 - INFO - 127.0.0.1 - - [24/Jun/2026 16:56:25] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:57:29,154 - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ContactFinder\\backend\\scraper.py', reloading
+2026-06-24 16:57:29,337 - INFO -  * Restarting with stat
+2026-06-24 16:57:30,411 - WARNING -  * Debugger is active!
+2026-06-24 16:57:30,414 - INFO -  * Debugger PIN: 209-277-498
+2026-06-24 16:57:42,058 - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ContactFinder\\backend\\searcher.py', reloading
+2026-06-24 16:57:42,334 - INFO -  * Restarting with stat
+2026-06-24 16:57:43,402 - WARNING -  * Debugger is active!
+2026-06-24 16:57:43,405 - INFO -  * Debugger PIN: 209-277-498
+2026-06-24 16:58:01,365 - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ContactFinder\\app.py', reloading
+2026-06-24 16:58:01,571 - INFO -  * Restarting with stat
+2026-06-24 16:58:02,579 - WARNING -  * Debugger is active!
+2026-06-24 16:58:02,583 - INFO -  * Debugger PIN: 209-277-498
+2026-06-24 16:58:14,008 - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ContactFinder\\backend\\extractor.py', reloading
+2026-06-24 16:58:14,217 - INFO -  * Restarting with stat
+2026-06-24 16:58:15,316 - WARNING -  * Debugger is active!
+2026-06-24 16:58:15,319 - INFO -  * Debugger PIN: 209-277-498
+2026-06-24 16:58:33,952 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.51:5000
+2026-06-24 16:58:33,952 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-24 16:58:33,954 - INFO -  * Restarting with stat
+2026-06-24 16:58:34,789 - WARNING -  * Debugger is active!
+2026-06-24 16:58:34,796 - INFO -  * Debugger PIN: 209-277-498
+2026-06-24 16:58:47,203 - INFO - 127.0.0.1 - - [24/Jun/2026 16:58:47] "GET / HTTP/1.1" 200 -
+2026-06-24 16:58:47,336 - INFO - 127.0.0.1 - - [24/Jun/2026 16:58:47] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:58:47,342 - INFO - 127.0.0.1 - - [24/Jun/2026 16:58:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-24 16:58:47,415 - INFO - 127.0.0.1 - - [24/Jun/2026 16:58:47] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:59:12,452 - INFO - 127.0.0.1 - - [24/Jun/2026 16:59:12] "GET / HTTP/1.1" 200 -
+2026-06-24 16:59:12,583 - INFO - 127.0.0.1 - - [24/Jun/2026 16:59:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-24 16:59:12,614 - INFO - 127.0.0.1 - - [24/Jun/2026 16:59:12] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:59:12,978 - INFO - 127.0.0.1 - - [24/Jun/2026 16:59:12] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:59:28,555 - INFO - 127.0.0.1 - - [24/Jun/2026 16:59:28] "GET / HTTP/1.1" 200 -
+2026-06-24 16:59:28,626 - INFO - 127.0.0.1 - - [24/Jun/2026 16:59:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-24 16:59:28,645 - INFO - 127.0.0.1 - - [24/Jun/2026 16:59:28] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:59:29,866 - INFO - 127.0.0.1 - - [24/Jun/2026 16:59:29] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-06-24 16:59:51,358 - INFO -  * Detected change in 'C:\\Users\\01\\IdeaProjects\\HelloWorld\\ContactFinder\\app.py', reloading
+2026-06-24 16:59:51,804 - INFO -  * Restarting with stat
